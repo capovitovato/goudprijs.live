@@ -29,7 +29,7 @@ jobs:
       - name: Prijs ophalen en site bouwen
         run: python update_price.py
 
-       - name: Uploaden naar Cloudflare Pages
+      - name: Uploaden naar Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
